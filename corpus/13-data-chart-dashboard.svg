@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" fill="none">
+  <g id="chart-grid">
+    <line x1="36" y1="48" x2="368" y2="48" stroke="#E7E5E4" stroke-width="1"/>
+    <line x1="36" y1="98" x2="368" y2="98" stroke="#E7E5E4" stroke-width="1"/>
+    <line x1="36" y1="148" x2="368" y2="148" stroke="#E7E5E4" stroke-width="1"/>
+    <line x1="36" y1="198" x2="368" y2="198" stroke="#A8A29E" stroke-width="1.5"/>
+  </g>
+  <g id="bars-group">
+    <rect id="bar-1" x="54" y="138" width="32" height="60" rx="6" fill="#E7E5E4"/>
+    <rect id="bar-2" x="108" y="114" width="32" height="84" rx="6" fill="#D6D3D1"/>
+    <rect id="bar-3" x="162" y="126" width="32" height="72" rx="6" fill="#D6D3D1"/>
+    <rect id="bar-4" x="216" y="88" width="32" height="110" rx="6" fill="#A8A29E"/>
+    <rect id="bar-5" x="270" y="66" width="32" height="132" rx="6" fill="#EA580C"/>
+    <rect id="bar-6" x="324" y="42" width="32" height="156" rx="6" fill="#1C1917"/>
+  </g>
+  <g id="trend-line-group">
+    <path id="trend-curve" d="M70 130C106 108 142 118 178 112C214 106 250 74 286 56C312 44 330 38 340 34" stroke="#C2410C" stroke-width="3" stroke-linecap="round"/>
+    <circle id="kpi-peak-dot" cx="340" cy="34" r="6" fill="#FAF8F5" stroke="#C2410C" stroke-width="3"/>
+  </g>
+</svg>

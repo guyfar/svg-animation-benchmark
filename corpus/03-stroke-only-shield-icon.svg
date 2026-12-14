@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
+  <path id="shield-outline" d="M120 36L186 64V116C186 160 157 194 120 206C83 194 54 160 54 116V64L120 36Z" stroke="#1C1917" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="check-mark" d="M90 122L111 143L154 98" stroke="#EA580C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="20" y1="20" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1B18"/>
+      <stop offset="100%" stop-color="#3B322C"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="badgeClip">
+      <rect x="24" y="24" width="192" height="192" rx="44"/>
+    </clipPath>
+    <mask id="ringMask">
+      <rect width="240" height="240" fill="white"/>
+      <circle cx="120" cy="120" r="42" fill="black"/>
+    </mask>
+    <filter id="softShadow" x="0" y="0" width="240" height="240" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1C1917" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g id="badge-shell" filter="url(#softShadow)">
+    <rect x="24" y="24" width="192" height="192" rx="44" fill="url(#bgGrad)"/>
+  </g>
+  <g id="ambient-glow" clip-path="url(#badgeClip)">
+    <circle cx="120" cy="88" r="96" fill="url(#amberGlow)"/>
+  </g>
+  <g id="outer-ring" mask="url(#ringMask)">
+    <circle cx="120" cy="120" r="64" stroke="#FDE68A" stroke-width="6" stroke-dasharray="18 10"/>
+  </g>
+  <g id="core-prism">
+    <path d="M120 74L154 134H86L120 74Z" stroke="#FEF3C7" stroke-width="5" stroke-linejoin="round" fill="#F59E0B" fill-opacity="0.2"/>
+    <circle cx="120" cy="120" r="8" fill="#FEF3C7"/>
+  </g>
+</svg>

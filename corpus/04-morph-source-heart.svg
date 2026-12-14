@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
+  <path id="morph-heart" d="M120 194C120 194 46 146 46 92C46 66 66 48 90 48C105 48 115 56 120 66C125 56 135 48 150 48C174 48 194 66 194 92C194 146 120 194 120 194Z" fill="#EE814A" stroke="#1C1917" stroke-width="4" stroke-linejoin="round"/>
+  <circle id="halo-track" cx="120" cy="120" r="96" stroke="#A8A29E" stroke-width="2" stroke-dasharray="6 10" opacity="0.5"/>
+</svg>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 28.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0) -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     x="0px" y="0px" viewBox="0 0 200 200" style="enable-background:new 0 0 200 200;" xml:space="preserve">
+  <style type="text/css">
+    .st0{fill:#1C1917;}
+    .st1{fill:none;stroke:#C2410C;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;}
+    .st2{fill:#F59E0B;}
+  </style>
+  <defs>
+    <linearGradient id="unusedGrad"><stop offset="0%" stop-color="#000"/></linearGradient>
+  </defs>
+  <g id="empty_wrapper"></g>
+  <g id="Shield_Base">
+    <path class="st0" d="M100.0001,20.0004L168.0002,48.0001v52.0003c0,38.4002-28.8001,71.2004-68.0001,80.0002
+      c-39.2002-8.7998-68.0001-41.6-68.0001-80.0002V48.0001L100.0001,20.0004z"/>
+  </g>
+  <g id="Check_Mark">
+    <polyline class="st1" points="68.5,102.5 91.2,124.8 134.6,78.4"/>
+  </g>
+  <g id="Spark_Dot">
+    <circle class="st2" cx="150.000" cy="40.000" r="8.000"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <linearGradient id="prismLeft" x1="36" y1="32" x2="148" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="55%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+    <linearGradient id="prismRight" x1="120" y1="28" x2="204" y2="204" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="50%" stop-color="#FDBA74"/>
+      <stop offset="100%" stop-color="#C85A28"/>
+    </linearGradient>
+  </defs>
+  <g id="prism-shell">
+    <path id="prism-left-facet" d="M120 26L38 176L120 214V26Z" fill="url(#prismLeft)"/>
+    <path id="prism-right-facet" d="M120 26L202 176L120 214V26Z" fill="url(#prismRight)" fill-opacity="0.92"/>
+  </g>
+  <g id="prism-accent">
+    <path id="prism-bolt" d="M126 66L88 128H118L108 174L154 112H122L126 66Z" fill="#1C1917" stroke="#FAF7F2" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>

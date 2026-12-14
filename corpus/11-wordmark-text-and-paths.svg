@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120" fill="none">
+  <g id="brand-mark">
+    <rect x="16" y="22" width="76" height="76" rx="20" fill="#1C1917"/>
+    <path id="mark-bezier" d="M36 74C36 46 72 74 72 46" stroke="#F59E0B" stroke-width="6" stroke-linecap="round"/>
+    <circle id="mark-dot-start" cx="36" cy="74" r="5" fill="#FAF8F5"/>
+    <circle id="mark-dot-end" cx="72" cy="46" r="5" fill="#FAF8F5"/>
+  </g>
+  <g id="brand-wordmark">
+    <text x="112" y="66" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.03em" fill="#1C1917">
+      SVG<tspan fill="#C2410C">Animator</tspan>
+    </text>
+    <text x="114" y="90" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500" letter-spacing="0.08em" fill="#78716C">
+      PRECISION VECTOR MOTION
+    </text>
+  </g>
+  <path id="accent-underline" d="M112 74H368" stroke="#E7E5E4" stroke-width="2" stroke-linecap="round"/>
+</svg>

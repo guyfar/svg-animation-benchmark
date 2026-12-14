@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
+  <path id="morph-star" d="M120 34L145 86L202 94L160 134L170 192L120 164L70 192L80 134L38 94L95 86L120 34Z" fill="#EE814A" stroke="#1C1917" stroke-width="4" stroke-linejoin="round"/>
+  <circle id="halo-track" cx="120" cy="120" r="96" stroke="#A8A29E" stroke-width="2" stroke-dasharray="6 10" opacity="0.5"/>
+</svg>

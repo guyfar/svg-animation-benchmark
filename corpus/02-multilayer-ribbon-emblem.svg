@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="240" viewBox="0 0 220 240" fill="none">
+  <g id="ribbon-back">
+    <path id="ribbon-outer" d="M158 34C132 16 94 20 72 42L44 70C26 88 26 118 44 136C52 144 62 148 72 150L128 160C144 163 152 180 140 192L114 214C96 228 68 226 52 208" stroke="#EA580C" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="ribbon-front">
+    <path id="ribbon-inner" d="M156 54C136 42 108 44 92 60L68 84C58 94 58 110 70 118C76 122 84 124 92 126L142 136C166 141 180 166 168 188C158 206 138 214 118 212" stroke="#FAF7F2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle id="ribbon-node-top" cx="158" cy="34" r="9" fill="#1C1917" stroke="#FAF7F2" stroke-width="3"/>
+  <circle id="ribbon-node-bottom" cx="52" cy="208" r="9" fill="#1C1917" stroke="#FAF7F2" stroke-width="3"/>
+</svg>
